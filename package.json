@@ -1,0 +1,23 @@
+{
+  "name": "remotion-scene-video",
+  "version": "1.0.0",
+  "description": "Remotion 场景化视频生成器（主题系统 + Scene 编排 + 字幕/TTS）",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render src/index.js Main out/video.mp4",
+    "build:vertical": "remotion render src/index.js Main out/douyin.mp4",
+    "build:square": "remotion render src/index.js Main out/xiaohongshu.mp4",
+    "build:wide": "remotion render src/index.js Main out/shipinhao.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/zod-types": "^4.0.0",
+    "remotion": "^4.0.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
